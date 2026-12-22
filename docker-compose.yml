@@ -1,6 +1,7 @@
 services:
   api:
     image: ${IMAGE_NAME}:${IMAGE_TAG}
+    platform: linux/amd64
     container_name: ml-registry-api
     ports:
       - "8000:8000"
